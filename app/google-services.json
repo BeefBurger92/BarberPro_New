@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "426030541552",
+    "project_id": "barberpro-5d3bd",
+    "storage_bucket": "barberpro-5d3bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426030541552:android:3f8674ec5be2e8faac7035",
+        "android_client_info": {
+          "package_name": "com.example.barberpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkDEjHPwGhDGJqqosuv7tdZqSAKoGChHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
